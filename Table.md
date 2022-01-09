@@ -4,4 +4,4 @@
 |-----|------------|--------------|-----|
 |1.|Veena Jessie|1666|Hubli|
 |2.|Angana|1627|Bagalkot|
-|3.|shereya|1652|Dharwad|
+|3.|shreya|1652|Dharwad|
